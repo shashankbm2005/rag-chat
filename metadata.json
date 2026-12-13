@@ -1,0 +1,6 @@
+{
+  "name": "RAG-Based Dataset Chatbot",
+  "description": "A complete Retrieval-Augmented Generation (RAG) dataset chatbot built with Python, Pandas, Sentence Transformers, FAISS, Groq, and Streamlit.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
